@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+form {
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.08);
+}
+
+main {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #14b8a6 0%, #2563eb 50%, #1e1b4b 100%);
+}
